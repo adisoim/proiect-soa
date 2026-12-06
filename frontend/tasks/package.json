@@ -15,9 +15,9 @@
     "@types/react-dom": "^19.2.4",
     "autoprefixer": "^10.6.1",
     "css-loader": "^7.1.5",
-    "postcss": "^8.5.26",
+    "postcss": "^8.5.30",
     "postcss-loader": "^8.2.1",
-    "react-refresh": "^0.18.0",
+    "react-refresh": "^0.19.0",
     "ts-node": "^10.9.2",
     "typescript": "^7.0.2",
     "@tailwindcss/postcss": "^4.3.3",
@@ -25,7 +25,7 @@
   },
   "dependencies": {
     "@module-federation/enhanced": "^2.9.2",
-    "react": "^19.3.0",
+    "react": "^19.3.1",
     "react-dom": "^19.2.8"
   }
 }
